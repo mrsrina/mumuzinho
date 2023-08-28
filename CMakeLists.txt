@@ -8,4 +8,9 @@ file(GLOB_RECURSE MUMUZINHO_SRC_FILES "src/*.cpp")
 include_directories(src/)
 
 add_executable(mumuzinho ${MUMUZINHO_SRC_FILES})
-target_link_libraries(mumuzinho mingw32)
+target_link_libraries(mumuzinho mingw32
+                                SDL2main
+                                SDL2
+                                glew32
+                                opengl32
+                                -static-libgcc -static-libstdc++)

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CheatTable CheatEngineTableVersion="45">
+  <CheatEntries>
+    <CheatEntry>
+      <ID>0</ID>
+      <Description>"PTS Remaining"</Description>
+      <VariableType>4 Bytes</VariableType>
+      <Address>0FECD34C</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>1</ID>
+      <Description>"PTS Remaining 2"</Description>
+      <VariableType>4 Bytes</VariableType>
+      <Address>0FEC6588</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>2</ID>
+      <Description>"PTS Remaining 3"</Description>
+      <VariableType>4 Bytes</VariableType>
+      <Address>4FCCFDCC</Address>
+    </CheatEntry>
+  </CheatEntries>
+  <UserdefinedSymbols/>
+</CheatTable>
