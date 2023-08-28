@@ -4,6 +4,9 @@
 #include <iostream>
 #include <ostream>
 #include <sstream>
+
+#include <SDL2/SDL.h>
+#include <GL/GLEW.h>
 #include "win_api_helper.hpp"
 
 namespace mumuzinho {
@@ -29,6 +32,10 @@ namespace mumuzinho {
     struct runtime {
     public:
         mumuzinho::win_api_controller win_api_controller {};
+    public:
+        SDL_Window *p_sdl_root {};
+        SDL_Event sdl_event {};
+        bool mainloop {true};
     };
 
     extern mumuzinho::runtime application;
