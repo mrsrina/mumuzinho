@@ -41,6 +41,7 @@ void mumuzinho::win_api_controller::check_and_solve_mu_state() {
 
     mumuzinho::log() << "Process found!";
     mumuzinho::win_api_controller::mu_process_state = mumuzinho::process_state::found;
+    // 00105B70
 }
 
 void mumuzinho::win_api_controller::close_mu_handle() {
