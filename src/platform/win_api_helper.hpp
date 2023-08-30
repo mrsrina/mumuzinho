@@ -16,14 +16,8 @@ namespace mumuzinho {
     struct memory_input_info {
     public:
         const char *p_description {};
-        uint32_t address {};
+        uint64_t address {};
         uint64_t size {};
-    };
-
-    struct memory_output_info {
-    public:
-        const char *p_description {};
-        void *p_value {};
     };
 
     struct win_api_controller {
@@ -33,7 +27,8 @@ namespace mumuzinho {
         HINSTANCE hinstance {};
         HANDLE mu_handle {};
     public:
-        mumuzinho::result read_memory_output(const mumuzinho::memory_input_info *p_memory_input_info, mumuzinho::memory_output_info *p_memory_output_info);
+        mumuzinho::result read_memory(mumuzinho::memory_input_info &memory_input_info, void *p_output);
+        mumuzinho::result write_memory(mumuzinho::memory_input_info &memory_input_info, void *p_fill);
 
         void check_and_solve_mu_state();
         void close_mu_handle();

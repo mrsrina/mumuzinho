@@ -32,6 +32,8 @@ namespace mumuzinho {
     struct runtime {
     public:
         mumuzinho::win_api_controller win_api_controller {};
+        const char *p_process_name {};
+        uint64_t process_id {};
     public:
         SDL_Window *p_sdl_root {};
         SDL_Event sdl_event {};
